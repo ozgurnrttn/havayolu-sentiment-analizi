@@ -6,6 +6,17 @@ Soru: yorumun kimin hakkında olduğuna bakmak sonucu ne kadar değiştiriyor?
 
 **Rapor:** https://ozgurnurettinozturk.com/havayolu-sentiment-analizi
 
+<!-- ozet -->
+## Özet
+
+| | |
+|---|---|
+| **Sorun** | THY, Pegasus ve AJet hakkındaki YouTube yorumlarından markalara yönelik tonu ölçmek; ama yorumların gerçekten markayla ilgili olup olmadığını da sormak. |
+| **Yaklaşım** | 94 videonun altındaki 6.659 Türkçe yorumu duygu, hedef (marka mı, video mu, başka bir şey mi) ve konuya göre etiketledim, sonucu video türü ve kanal sahibine göre ayırdım. |
+| **Bulgu** | Yorumların yalnızca %33'ü markayla ilgili. Olumsuz payı video türüne göre %26 ile %83 arasında değişiyor; THY ile Pegasus arasındaki 23 puanlık farkın büyük kısmı hangi tür videoların toplandığından geliyor. Kanal sahibi, markaya yönelik net tonu 49 puan değiştiriyor. |
+| **Önerilen aksiyon** | Marka itibarını ölçerken markayla ilgisiz yorumları ayıklamak; iki markayı ya da iki dönemi ancak video türü ve mecra karışımı aynıyken karşılaştırmak; raporlarda sayının hangi mecradan geldiğini belirtmek. |
+<!-- /ozet -->
+
 ## Öne çıkanlar
 
 - **Yorumların yalnızca %33'ü markayla ilgili.** %35'i videonun kendisini (reklam, müzik, anlatıcı),
